@@ -1,0 +1,3 @@
+info text ;
+
+this is an image folder;
