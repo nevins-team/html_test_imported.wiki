@@ -13,8 +13,18 @@
 
 ![image03](code-edit.png)
 
+双链写法：
+
+[[code-edit.png]]
+
 ## 相对路径展示
 
 写成这样的形式:`[Chapter_01 讨论](/讨论)`
 
 [Chapter_01 讨论](/讨论)
+
+双链写法:
+
+[[讨论]]
+
+[[Chapter_01/讨论]]
