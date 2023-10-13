@@ -9,3 +9,7 @@ see the default commit message.
 相对路径调用:
 
 [relative_test](Chapter_02/relative_test)
+
+图片展示：
+
+![code-edit](code-edit.png)
