@@ -17,8 +17,8 @@
 
 写成这样的形式:`[Chapter_01 讨论](../Chapter_01/讨论.md)`
 
-[Chapter_01 讨论](../Chapter_01/讨论.md)
+[Chapter_01 讨论](../Chapter_01/讨论)
 
 写成这样的形式：`[Chapter_01 讨论](/Chapter_01/讨论.md)`
 
-[Chapter_01 讨论](/Chapter_01/讨论.md)
+[Chapter_01 讨论](/Chapter_01/讨论)
